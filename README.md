@@ -78,8 +78,8 @@ DOSBox 0.74 mit VGA 640 x 480 und EGA 640 x 350. Start aus dem GeoManager, Maus,
 Tasten, Menüs, Hilfe, Info, minimieren, verlassen und fortsetzen. Im
 Emulator-Test stimmen die erlaubten Züge mit einer zweiten Rechnung überein, und
 die Computer spielen 21 ganze Partien auf beiden Brettern, in allen Stärken und
-in acht Fenstergrößen, ohne dass Bildreste stehen bleiben. Die Töne sind noch
-nicht angehört.
+in acht Fenstergrößen, ohne dass Bildreste stehen bleiben. Die Töne sind in
+GeoWorks 1 angehört und in Ordnung.
 
 ## Lizenz
 
