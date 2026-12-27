@@ -1,0 +1,56 @@
+# Halma Hilfe -> echtes Hilfefenster (tools/gen_helptext.py).
+# "H " Ueberschrift, "T " Text, "B " Aufzaehlung, "C " Fortsetzung einer
+# Aufzaehlung, "S " hervorgehobene Zeile, leere Zeile = Absatzende.
+S Zum Blättern in dieser Hilfe…
+B Die Bildlaufleiste rechts benutzen oder die Knöpfe Seite hoch und Seite runter unten im Fenster. Schließen oder Esc beendet die Hilfe.
+
+H WORUM GEHT ES?
+T Bring alle deine Figuren in das Haus gegenüber. Wer es zuerst schafft,
+T gewinnt; die anderen spielen um die weiteren Plätze.
+
+H EIN ZUG
+B Klick auf eine deiner Figuren. Goldene Ringe zeigen, wohin sie kann.
+C Klick auf einen Ring, und sie hüpft los.
+B Schritt: auf ein freies Feld direkt daneben.
+B Sprung: über eine Figur hinweg auf das freie Feld dahinter. Es ist gleich,
+C wem sie gehört. Von dort darf es gleich weitergehen, so oft es passt.
+B Niemand wird geschlagen. Schritt und Sprung lassen sich nicht mischen.
+
+H IM ZIEL
+T Eine Figur im Zielhaus darf darin rücken, es aber nicht mehr verlassen.
+T Du bist fertig, wenn dein Zielhaus voll ist. Stehen dort noch fremde
+T Figuren, genügt es, wenn mehr als die Hälfte deine sind. Wer am Ende von
+T Fertigen eingesperrt ist, bekommt den nächsten Platz.
+
+H ZWEI BRETTER
+B Stern: sechs Nachbarn je Feld, zehn Figuren je Spieler, für zwei, drei,
+C vier oder sechs.
+B Quadrat: 16 mal 16 Felder, acht Nachbarn je Feld, auch schräg. Zu zweit
+C hat jeder 19 Figuren, zu dritt und zu viert 13.
+
+H KLEINE TIPPS ZUM GEWINNEN
+T Bau dir Leitern: Figuren mit je einem freien Feld dazwischen ergeben lange
+T Sprungketten. Lass niemanden allein zurück, denn am Ende fehlt ihm sonst
+T das Sprungbrett. Auch fremde Figuren sind gute Trittsteine.
+
+H NEUES SPIEL
+T Spiel, Neues Spiel oder die Taste N öffnet eine Tafel: Brett, Zahl der
+T Spieler, Stärke des Computers und je Spieler ein Name, Mensch oder
+T Computer. Pfeil auf und ab oder Tab wechselt die Zeile, Pfeil links und
+T rechts die Auswahl. Eingabe beginnt das Spiel, Esc bricht ab. Wer anfängt,
+T entscheidet das Los.
+
+H TIPP UND ZURÜCK
+T Tipp schlägt einen Zug vor, Eingabe führt ihn aus. Zug zurück nimmt deinen
+T letzten Zug und die Antworten darauf zurück. Ein Sieg mit einer dieser
+T Hilfen zählt nicht für die Rekorde.
+
+H TASTEN
+B Tab: nächste Figur, die ziehen kann. Pfeile: Zeiger bewegen. Leertaste
+C oder Eingabe: wählen und ziehen. Esc: loslassen.
+B N: neues Spiel. H: Tipp. Z oder Rücktaste: Zug zurück. R: Rekorde.
+B T: Töne. G: Gesichter. V: volle Fenstergröße.
+
+H SPIELSTAND
+T Ein angefangenes Spiel geht beim nächsten Start weiter. Spielstand,
+T Rekorde und Optionen stehen in GEOWORKS\STATE\HALMA.SAV.

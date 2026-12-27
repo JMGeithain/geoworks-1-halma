@@ -1,0 +1,30 @@
+Halma fuer GeoWorks 1 - Version 1.0
+===================================
+
+Bring alle deine Figuren in das Haus gegenueber: auf dem Stern fuer 2, 3, 4
+oder 6 Spieler, auf dem Quadrat fuer 2 bis 4, auch gegen den Computer.
+
+Installation
+  GeoWorks beenden, HALMA.GEO nach GEOWORKS\WORLD kopieren, GeoWorks
+  starten und im GeoManager "Halma" doppelklicken.
+
+Bedienung
+  Klick auf eine Figur       auswaehlen; goldene Ringe zeigen die Ziele
+  Klick auf einen Ring       dorthin ziehen
+  Tab                        naechste Figur, die ziehen kann
+  Pfeile, Leertaste, Eingabe Zeiger bewegen, waehlen, ziehen
+  H                          Tipp; Eingabe fuehrt ihn aus
+  Z, Ruecktaste              Zug zuruecknehmen
+  N                          neues Spiel: Brett, Mitspieler, Staerke
+  R                          Rekorde
+  G, T                       Gesichter, Toene ein / aus
+  V                          volle Fenstergroesse
+  F3                         Verlassen
+
+Mit einem Bildschirmtreiber fuer 64K oder mehr Farben (BB72_64.GEO ...)
+erscheint Halma in echten Farben, sonst in 16.
+
+Ein angefangenes Spiel geht beim naechsten Start weiter.
+Spielstand, Rekorde, Optionen: GEOWORKS\STATE\HALMA.SAV
+
+Copyright 2026 Johannes Moeller, Apache-Lizenz 2.0.
